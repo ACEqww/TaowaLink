@@ -19,6 +19,7 @@ Copyright (C) 2026 TaowaLink contributors
 - 许可：AGPL-3.0-or-later
 - 源码：https://github.com/burningtnt/Terracotta
 - 上游许可文本：[`third_party/terracotta/LICENSE`](third_party/terracotta/LICENSE)
+- 组件说明与许可例外：[`third_party/terracotta/README.md`](third_party/terracotta/README.md)
 
 App 中通过官方 `net.burningtnt.terracotta.TerracottaAndroidAPI` 调用其**未修改的**
 `libterracotta.so` 二进制；原生库位于 `libs/jniLibs/arm64-v8a/` 与
