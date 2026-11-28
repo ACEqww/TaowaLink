@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">陶瓦联机</string>
+    <string name="channel_name">联机服务</string>
+    <string name="channel_desc">保持陶瓦联机通道在后台运行</string>
+    <string name="vpn_notification_title">陶瓦联机正在运行</string>
+    <string name="vpn_notification_text">联机通道已建立，切换到游戏即可加入</string>
+    <string name="attribution">Powered by Terracotta v0.4.2 · AGPL-3.0 · © burningtnt</string>
+    <string name="license_title">开源许可</string>
+</resources>

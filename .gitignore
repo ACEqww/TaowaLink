@@ -1,0 +1,25 @@
+# Build output
+build/
+*.apk
+*.aab
+*.idsig
+
+# Signing material — never commit
+*.keystore
+*.jks
+keystore.properties
+
+# IDE / editor
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# Local machine
+local.properties
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
