@@ -10,6 +10,22 @@
 - 架构：`arm64-v8a`、`x86_64`（16 KB page size 已对齐）
 - 安装包：GitHub Release 中的 `TaowaLink-1.0.1-android17.apk`（约 16.3 MB；仓库不提交 APK）
 
+## ⬇️ 下载安装
+
+**不熟悉 GitHub 也没关系，直接点下面这个链接下载 APK：**
+
+### [👉 点击下载 TaowaLink 1.0.1（Android 17，16.3 MB）](https://github.com/ACEqww/TaowaLink/releases/latest/download/TaowaLink-1.0.1-android17.apk)
+
+下载后传到手机上安装即可（需要允许“安装未知来源应用”）。
+
+如果上面的按钮打不开，可以：
+
+1. 打开 [Releases 页面](https://github.com/ACEqww/TaowaLink/releases/latest)；
+2. 在 **Assets** 里点 `TaowaLink-1.0.1-android17.apk` 下载。
+
+> 固定版本直链（不随最新版变化）：
+> <https://github.com/ACEqww/TaowaLink/releases/download/v1.0.1/TaowaLink-1.0.1-android17.apk>
+
 ## 界面
 
 | 主界面 | VPN 分流提示 |
