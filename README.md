@@ -26,6 +26,9 @@
 > 固定版本直链（不随最新版变化）：
 > <https://github.com/ACEqww/TaowaLink/releases/download/v1.0.1/TaowaLink-1.0.1-android17.apk>
 
+更完整的介绍页（截图、FAQ、SHA-256 校验、English 简介）：
+<https://aceqww.github.io/TaowaLink/>
+
 ## 界面
 
 | 主界面 | VPN 分流提示 |
@@ -152,3 +155,31 @@ AGPL-3.0-or-later 发布，© 2023–2026 burningtnt and contributors。App 内�
 - 仅提供 arm64-v8a 与 x86_64；armeabi-v7a / x86 设备无法安装（官方预编译包未提供稳定 v7a 下载）。
 - 只支持陶瓦 v0.4.2 的 `U/` 房间码（scaffolding），旧版 TerracottaLegacy / PCL2CE 码已不支持。
 - 需要双方都安装 Minecraft Java 版并允许 VPN；房主必须在游戏里「对局域网开放」。
+
+## English
+
+**TaowaLink** is an unofficial Android client for
+[Terracotta](https://github.com/burningtnt/Terracotta) — a room-code based LAN
+multiplayer tool for **Minecraft Java Edition**. It uses Terracotta's official
+Android JNI API and the unmodified `libterracotta.so`, and is released under
+**AGPL-3.0-or-later**.
+
+- **Download APK (16.3 MB):**
+  <https://github.com/ACEqww/TaowaLink/releases/latest/download/TaowaLink-1.0.1-android17.apk>
+- **Release page:** <https://github.com/ACEqww/TaowaLink/releases/latest>
+- **Landing page (screenshots, FAQ):** <https://aceqww.github.io/TaowaLink/>
+
+Features:
+
+- Join a host with a `U/XXXX-XXXX-XXXX-XXXX` room code.
+- Host a world by scanning Minecraft's LAN world, then share the generated code.
+- VPN split tunneling: only the Minecraft launcher is routed through the VPN,
+  so other apps keep their internet connection.
+- Live connection log, Chinese UI, Android 8.0+ (targetSdk 37 / Android 17).
+- Native ABIs: `arm64-v8a`, `x86_64`.
+
+Keywords: Minecraft Java Edition Android LAN, Terracotta Android client,
+TaowaLink APK, room code multiplayer, Minecraft mobile multiplayer.
+
+Terracotta © 2023–2026 burningtnt and contributors, licensed under AGPL-3.0.
+This project is not affiliated with Mojang Studios or Microsoft.

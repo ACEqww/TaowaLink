@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+# 允许 AI / 搜索爬虫
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://aceqww.github.io/TaowaLink/sitemap.xml

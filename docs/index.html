@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>陶瓦联机 TaowaLink — Minecraft Java 版安卓联机客户端 APK 下载</title>
+<meta name="description" content="陶瓦联机（TaowaLink）是 Minecraft Java 版的安卓局域网联机客户端，基于 Terracotta 官方 Android JNI 内核。支持房间码加入/创建大厅、VPN 分流，Android 8.0–17，免费开源 APK 下载。">
+<meta name="keywords" content="陶瓦联机,TaowaLink,Terracotta 安卓,Terracotta Android,我的世界 手机 联机,Minecraft Java 安卓联机,房间码,局域网,APK 下载">
+<meta name="author" content="ACEqww">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://aceqww.github.io/TaowaLink/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="陶瓦联机 TaowaLink — Minecraft Java 版安卓联机客户端">
+<meta property="og:description" content="基于 Terracotta 官方 JNI 内核的 Minecraft Java 版安卓联机客户端，支持房间码、VPN 分流，Android 8.0–17，免费开源。">
+<meta property="og:url" content="https://aceqww.github.io/TaowaLink/">
+<meta property="og:image" content="https://aceqww.github.io/TaowaLink/screenshot-home.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="陶瓦联机 TaowaLink — Minecraft Java 版安卓联机客户端">
+<meta name="twitter:description" content="基于 Terracotta 官方 JNI 内核，支持房间码、VPN 分流，Android 8.0–17，免费开源。">
+<meta name="twitter:image" content="https://aceqww.github.io/TaowaLink/screenshot-home.png">
+<style>
+:root{
+  --bg:#0f1012; --surface:#1a1c20; --surface2:#22252b; --inset:#14161a;
+  --stroke:#2e333b; --text:#f2f3f5; --dim:#a7aeb9; --faint:#6c7480;
+  --accent:#4c8dff; --accent2:#3f7de0; --terra:#d97757; --green:#4cd08a;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:"Segoe UI","Microsoft YaHei","PingFang SC","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  line-height:1.75;font-size:16px;-webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+header{padding:26px 0 8px;display:flex;align-items:center;gap:14px}
+.logo{
+  width:52px;height:52px;border-radius:15px;flex:none;
+  background:linear-gradient(145deg,#e8916a,#a8462d);
+  display:flex;align-items:center;justify-content:center;
+  font-size:28px;font-weight:700;color:#fff;
+  box-shadow:0 6px 18px rgba(168,70,45,.28);
+}
+.brand{font-size:22px;font-weight:700;letter-spacing:.3px}
+.brand small{display:block;font-size:13px;font-weight:400;color:var(--dim);letter-spacing:.2px}
+.hero{padding:34px 0 10px}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.2;margin:0 0 14px;letter-spacing:-1px}
+.hero p.lead{font-size:clamp(17px,2.4vw,20px);color:var(--dim);margin:0 0 26px;max-width:760px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none}
+.meta li{background:var(--surface);border:1px solid var(--stroke);color:var(--dim);font-size:13.5px;padding:5px 12px;border-radius:999px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:12px;font-size:17px;font-weight:600;border:1px solid transparent;transition:transform .12s ease,background .12s ease}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn-primary{background:var(--accent2);color:#fff}
+.btn-primary:hover{background:#4c8dff}
+.btn-ghost{background:var(--surface);border-color:var(--stroke);color:var(--text)}
+.btn-ghost:hover{background:var(--surface2)}
+.note{font-size:14px;color:var(--faint);margin:10px 0 0}
+.hero-shot{margin:34px 0 0;border:1px solid var(--stroke);border-radius:18px;overflow:hidden;background:var(--surface)}
+.hero-shot img{display:block;width:100%;height:auto}
+section{padding:40px 0 6px;border-top:1px solid var(--stroke);margin-top:44px}
+h2{font-size:clamp(23px,3.4vw,30px);margin:0 0 16px;letter-spacing:-.4px}
+h3{font-size:18px;margin:26px 0 8px}
+p{margin:0 0 14px;color:var(--dim)}
+p strong{color:var(--text)}
+ul.feature{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+ul.feature li{background:var(--surface);border:1px solid var(--stroke);border-radius:14px;padding:15px 17px;color:var(--dim);font-size:15px}
+ul.feature b{display:block;color:var(--text);font-size:15.5px;margin-bottom:3px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.shots figure{margin:0;background:var(--surface);border:1px solid var(--stroke);border-radius:16px;overflow:hidden}
+.shots img{display:block;width:100%;height:auto}
+.shots figcaption{padding:9px 14px 12px;font-size:13.5px;color:var(--faint)}
+ol.steps{padding-left:22px;color:var(--dim)}
+ol.steps li{margin:8px 0}
+code{background:var(--inset);border:1px solid var(--stroke);border-radius:6px;padding:1px 6px;font-size:.92em;color:#e6e9ee;font-family:Consolas,"SFMono-Regular",monospace}
+pre{background:var(--inset);border:1px solid var(--stroke);border-radius:12px;padding:14px 16px;overflow:auto;font-size:13.5px;line-height:1.6}
+pre code{background:none;border:0;padding:0}
+details{background:var(--surface);border:1px solid var(--stroke);border-radius:12px;padding:14px 18px;margin:10px 0}
+details summary{cursor:pointer;font-weight:600;color:var(--text);font-size:16px;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"＋";float:right;color:var(--faint);font-weight:400}
+details[open] summary::after{content:"－"}
+details p{margin:12px 0 0;font-size:15px}
+.notice{background:rgba(217,119,87,.1);border:1px solid rgba(217,119,87,.35);border-radius:12px;padding:14px 17px;color:var(--dim);font-size:14.5px}
+.notice b{color:var(--text)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.links a{background:var(--surface);border:1px solid var(--stroke);border-radius:10px;padding:9px 14px;color:var(--text);font-size:14.5px}
+.links a:hover{background:var(--surface2);text-decoration:none}
+footer{border-top:1px solid var(--stroke);margin-top:52px;padding:26px 0 46px;color:var(--faint);font-size:13.5px}
+footer p{margin:4px 0;color:var(--faint)}
+@media(max-width:720px){
+  .shots{grid-template-columns:1fr}
+  .btn{width:100%}
+  .cta{gap:10px}
+  header{padding-top:18px}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "陶瓦联机 (TaowaLink)",
+  "alternateName": ["TaowaLink", "陶瓦联机安卓版", "Terracotta Android Client"],
+  "operatingSystem": "Android 8.0 (API 26) 及以上，支持 Android 17 (API 37)",
+  "applicationCategory": "GameApplication",
+  "applicationSubCategory": "Minecraft LAN multiplayer tool",
+  "softwareVersion": "1.0.1",
+  "fileSize": "16.3MB",
+  "downloadUrl": "https://github.com/ACEqww/TaowaLink/releases/latest/download/TaowaLink-1.0.1-android17.apk",
+  "installUrl": "https://github.com/ACEqww/TaowaLink/releases/latest",
+  "softwareHelp": "https://github.com/ACEqww/TaowaLink#readme",
+  "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+  "author": {"@type": "Person", "name": "ACEqww", "url": "https://github.com/ACEqww"},
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "陶瓦联机是 Terracotta 官方应用吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "不是。陶瓦联机（TaowaLink）是第三方 Android 客户端，通过 Terracotta 官方 Android JNI API 集成其未修改的 libterracotta.so，以 AGPL-3.0-or-later 开源，并非 Terracotta 官方发布。"}
+    },
+    {
+      "@type": "Question",
+      "name": "支持 Android 17 吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "支持。APK 的 targetSdk 与 compileSdk 都是 37（Android 17），minSdk 26。已声明并运行时申请 Android 17 的 ACCESS_LOCAL_NETWORK 本地网络权限。界面与 VPN 流程在 Android 16（API 36）模拟器上完整验证；API 37 模拟器因 SurfaceFlinger 缺陷未能稳定运行。"}
+    },
+    {
+      "@type": "Question",
+      "name": "开启 VPN 后其他应用会断网吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "1.0.1 已修复。默认只把 Minecraft 启动器放进 VPN，其他应用继续走原来的网络；如果没检测到启动器，加入/创建前会提示，可以选择应用或仍然继续。"}
+    },
+    {
+      "@type": "Question",
+      "name": "需要登录 Natayark 账户吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "不需要。陶瓦联机使用 U/XXXX-XXXX-XXXX-XXXX 房间码组网，没有账号系统；玩家名只用于显示给大厅成员。"}
+    },
+    {
+      "@type": "Question",
+      "name": "APK 在哪里下载？",
+      "acceptedAnswer": {"@type": "Answer", "text": "在 GitHub Releases 下载 TaowaLink-1.0.1-android17.apk，约 16.3 MB，支持 arm64-v8a 与 x86_64。直链：https://github.com/ACEqww/TaowaLink/releases/latest/download/TaowaLink-1.0.1-android17.apk"}
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="logo">陶</div>
+  <div class="brand">陶瓦联机 <small>TaowaLink · Minecraft Java 版安卓联机</small></div>
+</header>
+
+<div class="hero">
+  <h1>陶瓦联机<br>Minecraft Java 版，手机也能联机</h1>
+  <p class="lead">基于 <strong>Terracotta（陶瓦）官方 Android JNI 内核</strong>的安卓客户端。输入朋友的房间码就能加入局域网大厅，也可以把自己的世界创建成大厅；不需要 Natayark 账号，支持 Android 8.0 到 Android 17。</p>
+  <ul class="meta">
+    <li>版本 1.0.1</li>
+    <li>16.3 MB</li>
+    <li>Android 8.0+ / API 37</li>
+    <li>arm64-v8a · x86_64</li>
+    <li>免费 · AGPL-3.0 开源</li>
+  </ul>
+  <div class="cta">
+    <a class="btn btn-primary" href="https://github.com/ACEqww/TaowaLink/releases/latest/download/TaowaLink-1.0.1-android17.apk">⬇ 下载 APK（16.3 MB）</a>
+    <a class="btn btn-ghost" href="https://github.com/ACEqww/TaowaLink" target="_blank" rel="noopener">GitHub 源码</a>
+  </div>
+  <p class="note">下载后传到手机安装，需要允许「安装未知来源应用」。如果按钮失效，请到 <a href="https://github.com/ACEqww/TaowaLink/releases/latest">Releases 页面</a> 的 Assets 中下载。</p>
+
+  <div class="hero-shot">
+    <img src="screenshot-home.png" alt="陶瓦联机主界面：加入大厅、创建大厅与连接日志" width="1080" height="2400" loading="eager">
+  </div>
+</div>
+
+<section id="what">
+  <h2>这是什么？</h2>
+  <p><strong>陶瓦联机（TaowaLink）</strong>是一个真正能用的《我的世界》Java 版局域网联机工具，不是只有界面的演示 App。它把 Terracotta 的 P2P 组网内核封装成原生 Android 应用：房主在游戏里「对局域网开放」，App 扫描到世界后生成 <code>U/XXXX-XXXX-XXXX-XXXX</code> 房间码；加入者输入房间码，App 建立 VPN 通道，游戏里就能在「多人游戏 → 局域网大厅」看到对方的世界。</p>
+  <p>相比在手机上跑启动器或电脑开热点，陶瓦联机把联机所需的状态、日志和权限都放在一个界面里，并且针对手机网络做了 VPN 分流，避免开 VPN 后微信、浏览器等其他应用断网。</p>
+  <ul class="feature">
+    <li><b>加入大厅</b>输入房间码自动校验格式，建立通道后显示 <code>127.0.0.1</code> 地址。</li>
+    <li><b>创建大厅</b>自动扫描 Minecraft 局域网世界，生成房间码并一键复制。</li>
+    <li><b>VPN 分流</b>默认只接管 Minecraft 启动器，其他 App 不受影响。</li>
+    <li><b>实时日志</b>固定底部面板，显示 App 状态与 Terracotta 原生日志，可复制、清空、收起。</li>
+    <li><b>状态面板</b>待机、扫描、建立通道、已连接、异常都有中文说明和操作按钮。</li>
+    <li><b>深色大字号</b>深黑灰背景，正文 15–16sp，按钮 15–16sp，手机上看得清。</li>
+  </ul>
+</section>
+
+<section id="shots">
+  <h2>界面截图</h2>
+  <div class="shots">
+    <figure>
+      <img src="screenshot-home.png" alt="陶瓦联机首页：待机状态、加入大厅、创建大厅、连接日志" width="1080" height="2400" loading="lazy">
+      <figcaption>首页：房间码加入 / 创建大厅 / 连接日志</figcaption>
+    </figure>
+    <figure>
+      <img src="screenshot-vpn-scope.png" alt="陶瓦联机 VPN 分流提示：没有找到 Minecraft 启动器时的选择窗口" width="1080" height="2400" loading="lazy">
+      <figcaption>VPN 分流：没检测到启动器时会提示选择</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="how">
+  <h2>怎么用</h2>
+  <h3>房主</h3>
+  <ol class="steps">
+    <li>打开 Minecraft Java 版，进入一个世界。</li>
+    <li>按 ESC →「对局域网开放」。</li>
+    <li>回到陶瓦联机，点「创建」，首次会请求 VPN 与本地网络权限。</li>
+    <li>扫描到世界后复制大厅编号发给朋友，保持 App 在后台运行。</li>
+  </ol>
+  <h3>加入者</h3>
+  <ol class="steps">
+    <li>输入朋友发来的大厅编号，点「加入」。</li>
+    <li>等待状态变成「已连接」，界面会显示 <code>127.0.0.1</code> 地址。</li>
+    <li>打开游戏 → 多人游戏 → 局域网大厅加入。</li>
+  </ol>
+  <p class="notice"><b>注意：</b>双方都需要安装 Minecraft Java 版并允许 VPN；房主必须在游戏里开启「对局域网开放」。房间码只支持陶瓦 v0.4.2 的 <code>U/</code> 格式，旧版 TerracottaLegacy / PCL2CE 码不再支持。</p>
+</section>
+
+<section id="faq">
+  <h2>常见问题</h2>
+  <details open>
+    <summary>陶瓦联机是 Terracotta 官方应用吗？</summary>
+    <p>不是。陶瓦联机（TaowaLink）是<b>第三方</b> Android 客户端，通过 Terracotta 官方 Android JNI API 集成其未修改的 <code>libterracotta.so</code>，以 AGPL-3.0-or-later 开源，并非 Terracotta 官方发布。</p>
+  </details>
+  <details>
+    <summary>支持 Android 17 吗？</summary>
+    <p>支持。APK 的 targetSdk 与 compileSdk 都是 <b>37（Android 17）</b>，minSdk 26。已声明并运行时申请 Android 17 的 <code>ACCESS_LOCAL_NETWORK</code> 本地网络权限。界面与 VPN 流程在 Android 16（API 36）模拟器上完整验证；Google 的 API 37 模拟器存在 SurfaceFlinger 崩溃，未能在 API 37 模拟器上完成同等验证，这是模拟器缺陷，不是 App 崩溃。</p>
+  </details>
+  <details>
+    <summary>开启 VPN 后其他应用会断网吗？</summary>
+    <p>1.0.1 已修复。默认只把 Minecraft 启动器放进 VPN，其他应用继续走原来的网络；如果没检测到启动器，加入/创建前会提示，可以在「玩家 → 联机应用」里手动选择，或仍然继续（全部应用接管，可能影响其他应用联网）。</p>
+  </details>
+  <details>
+    <summary>需要登录 Natayark 账户吗？</summary>
+    <p>不需要。陶瓦联机使用 <code>U/XXXX-XXXX-XXXX-XXXX</code> 房间码组网，没有账号系统；「玩家」里设置的名字只用于显示给大厅成员。</p>
+  </details>
+  <details>
+    <summary>安装失败 / 解析包错误怎么办？</summary>
+    <p>APK 只包含 <code>arm64-v8a</code> 与 <code>x86_64</code>，armeabi-v7a / x86 设备无法安装。请确认系统为 Android 8.0 及以上，并在系统设置里允许浏览器或文件管理器「安装未知来源应用」。下载后建议核对 SHA-256。</p>
+  </details>
+  <details>
+    <summary>APK 在哪里下载？</summary>
+    <p>在 <a href="https://github.com/ACEqww/TaowaLink/releases/latest">GitHub Releases</a> 下载 <code>TaowaLink-1.0.1-android17.apk</code>，约 16.3 MB。直链：<a href="https://github.com/ACEqww/TaowaLink/releases/latest/download/TaowaLink-1.0.1-android17.apk">releases/latest/download/TaowaLink-1.0.1-android17.apk</a>。</p>
+  </details>
+</section>
+
+<section id="download">
+  <h2>下载与校验</h2>
+  <pre><code>文件：TaowaLink-1.0.1-android17.apk
+大小：17,098,759 字节（16.3 MB）
+SHA-256：E528621F6F4D2E9FB1DB442E0FEC1C475EB3F5B657AA2D55F86938F4905BC0EE</code></pre>
+  <p>Windows 校验：<code>Get-FileHash .\TaowaLink-1.0.1-android17.apk -Algorithm SHA256</code></p>
+  <div class="cta">
+    <a class="btn btn-primary" href="https://github.com/ACEqww/TaowaLink/releases/latest/download/TaowaLink-1.0.1-android17.apk">⬇ 下载 APK</a>
+    <a class="btn btn-ghost" href="https://github.com/ACEqww/TaowaLink/releases/tag/v1.0.1">查看 v1.0.1 发布页</a>
+  </div>
+</section>
+
+<section id="open">
+  <h2>开源与许可</h2>
+  <p>本项目以 <strong>AGPL-3.0-or-later</strong> 发布，与上游 Terracotta 保持一致。App 内置「开源许可」页面，主界面底部保留 “Powered by Terracotta v0.4.2 · AGPL-3.0 · © burningtnt” 字样。</p>
+  <p>本应用通过 Terracotta 官方 Android JNI API 集成其未修改的二进制。Terracotta © 2023–2026 burningtnt and contributors，项目地址：<a href="https://github.com/burningtnt/Terracotta" target="_blank" rel="noopener">github.com/burningtnt/Terracotta</a>。</p>
+  <div class="links">
+    <a href="https://github.com/ACEqww/TaowaLink" target="_blank" rel="noopener">GitHub 仓库</a>
+    <a href="https://github.com/ACEqww/TaowaLink/blob/main/README.md" target="_blank" rel="noopener">README</a>
+    <a href="https://github.com/ACEqww/TaowaLink/blob/main/LICENSE" target="_blank" rel="noopener">AGPL-3.0 许可证</a>
+    <a href="https://github.com/ACEqww/TaowaLink/releases" target="_blank" rel="noopener">全部版本</a>
+  </div>
+</section>
+
+<footer>
+  <p>陶瓦联机 TaowaLink · 非 Terracotta 官方应用 · 最后更新 2026-11-28</p>
+  <p>Minecraft 是 Mojang Studios 的商标，本项目与 Mojang / Microsoft 无关。</p>
+</footer>
+
+</div>
+</body>
+</html>
